@@ -57,8 +57,8 @@ If you need help, follow the instructions on https://github.com/ttn-zh/ic880a-ga
 
 ## Setting up the software
 For instructions click on 
-https://github.com/ttn-zh/ic880a-gateway/tree/spi
-https://github.com/ttn-zh/ic880a-gateway/wiki#setting-up-the-software (detailed)
+* https://github.com/ttn-zh/ic880a-gateway/tree/spi
+* https://github.com/ttn-zh/ic880a-gateway/wiki#setting-up-the-software (detailed)
 
 ## Setting up the Cloud
 * For joining to **The Things Netowrk** community register yourself on the https://www.thethingsnetwork.org/ - after registration you will be able to add the Gateway to the map.
