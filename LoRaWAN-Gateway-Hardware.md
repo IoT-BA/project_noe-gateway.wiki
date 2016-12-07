@@ -7,6 +7,7 @@ Only one official version is supported - outdoor type in rugged outdoor enclosur
   * clip to hold the DC/DC in place
   * heatshrink to covet the DC/DC adapter
 
+
   * soldering iron
   * solder
   * blade cutter
@@ -55,11 +56,11 @@ DC-DC to 5V | http://rlx.sk/en/power-supply-control-boards/2119-lm2596-dc-dc-buc
 If you need help, follow the instructions on https://github.com/ttn-zh/ic880a-gateway/wiki#putting-it-all-together
 
 ## Setting up the software
-
-Instructions are on https://github.com/ttn-zh/ic880a-gateway/wiki#setting-up-the-software and https://github.com/ttn-zh/ic880a-gateway/wiki.
+For instructions click on 
+https://github.com/ttn-zh/ic880a-gateway/tree/spi
+https://github.com/ttn-zh/ic880a-gateway/wiki#setting-up-the-software (detailed)
 
 ## Cloud
+* For joining to **The Things Netowrk** community register yourself on the https://www.thethingsnetwork.org/ - after registration you will be able to add the Gateway to the map.
 
-For joining to The Things Netowrk community register yourself on the https://www.thethingsnetwork.org/ - after registration you will be able to add the Gateway to the map.
-
-For installation/compilation of Brocaar's LoRaWAN infrastructure see https://github.com/hecko/brocaar-lorawan-docker.
+* For installation/compilation of **Brocaar's LoRaWAN infrastructure** see https://github.com/hecko/brocaar-lorawan-docker.
