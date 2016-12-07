@@ -49,3 +49,7 @@ Antenna with N-M connector from 2J - sos.sk - 228150 / 212104-C315N-868MHz | htt
 --- | --- | ---
 Jumper cables | http://rlx.sk/en/prototyping-breadboard-cable-pcb/4419-0mm-to-254mm-dual-female-jumper-wire-200mm-40x-pack-er-pcw00101d.html?search_query=jumper+female&results=46 |**3.59 EUR**
 DC-DC to 5V | http://rlx.sk/en/power-supply-control-boards/2119-lm2596-dc-dc-buck-converter-step-down-power-module-output-125v-35v.html |**4 EUR**
+
+
+## Putting All Together
+If you need help, follow the instructions on https://github.com/ttn-zh/ic880a-gateway/wiki#putting-it-all-together
