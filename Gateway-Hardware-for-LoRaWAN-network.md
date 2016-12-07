@@ -1,4 +1,3 @@
-# Gateway Hardware for LoRaWAN network
 Only one official version is supported - outdoor type in rugged outdoor enclosure.
 
   * screws for wood / plastic 2.5x12mm (8x)
