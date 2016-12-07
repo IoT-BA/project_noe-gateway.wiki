@@ -1,3 +1,4 @@
+## Necessary tools
 Only one official version is supported - outdoor type in rugged outdoor enclosure.
 
   * screws for wood / plastic 2.5x12mm (8x)
@@ -6,7 +7,6 @@ Only one official version is supported - outdoor type in rugged outdoor enclosur
   * clip to hold the DC/DC in place
   * heatshrink to covet the DC/DC adapter
 
-Necessary tools:
   * soldering iron
   * solder
   * blade cutter
@@ -17,7 +17,7 @@ Necessary tools:
 ## Shopping basket 
 All prices including VAT
 
-### IMST
+#### IMST
 
  |  |  |
 --- | --- | ---
