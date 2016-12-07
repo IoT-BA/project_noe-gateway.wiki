@@ -54,7 +54,7 @@ DC-DC to 5V | http://rlx.sk/en/power-supply-control-boards/2119-lm2596-dc-dc-buc
 ## Putting All Together
 If you need help, follow the instructions on https://github.com/ttn-zh/ic880a-gateway/wiki#putting-it-all-together
 
-## Setting up software
+## Setting up the software
 
 Instructions are on https://github.com/ttn-zh/ic880a-gateway/wiki#setting-up-the-software and https://github.com/ttn-zh/ic880a-gateway/wiki.
 
