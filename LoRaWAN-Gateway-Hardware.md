@@ -53,3 +53,13 @@ DC-DC to 5V | http://rlx.sk/en/power-supply-control-boards/2119-lm2596-dc-dc-buc
 
 ## Putting All Together
 If you need help, follow the instructions on https://github.com/ttn-zh/ic880a-gateway/wiki#putting-it-all-together
+
+## Setting up software
+
+Instructions are on https://github.com/ttn-zh/ic880a-gateway/wiki#setting-up-the-software and https://github.com/ttn-zh/ic880a-gateway/wiki.
+
+## Cloud
+
+For joining to The Things Netowrk community register yourself on the https://www.thethingsnetwork.org/ - after registration you will be able to add the Gateway to the map.
+
+For installation/compilation of Brocaar's LoRaWAN infrastructure see https://github.com/hecko/brocaar-lorawan-docker.
