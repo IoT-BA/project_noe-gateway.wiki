@@ -43,6 +43,8 @@ Passive POE Set - RF Elements|http://www.lancentrum.eu/det/sk/42/186/1338/Passiv
 
 Priamy kontakt: tyuch@tes-slovakia.sk
 
+ |  |  |
+--- | --- | ---
 RF Elements waterproof connector | http://www.rfelements.com/assets/Uploads/Datasheet-RJ45-WPC-g.pdf| **6.5 Eur**
 
 #### SOS
