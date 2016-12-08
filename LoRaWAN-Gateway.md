@@ -37,8 +37,13 @@ Flash card | http://sk.farnell.com/transcend/tsraspi10-16g/16gb-microsd-card-pre
 --- | --- | ---
 Pigtail|http://www.lancentrum.eu/det/sk/30/41/198/Pigtail-UFLN-F-30cm-RG316| **4.2 EUR**
 Enclosure | http://www.lancentrum.eu/det/sk/11/292/518/StationBox®-ALU | **37 EUR** 
-RF Elements waterproof connector - buy directly from RFE|http://www.rfelements.com/assets/Uploads/Datasheet-RJ45-WPC-g.pdf| **5 Eur**
 Passive POE Set - RF Elements|http://www.lancentrum.eu/det/sk/42/186/1338/Passive-PoE™-set-v2-injektor--splitter| **4.5 Eur**
+
+#### tes-slovakia.sk
+
+Priamy kontakt: tyuch@tes-slovakia.sk
+
+RF Elements waterproof connector | http://www.rfelements.com/assets/Uploads/Datasheet-RJ45-WPC-g.pdf| **6.5 Eur**
 
 #### SOS
  |  |  |
