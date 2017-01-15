@@ -29,7 +29,7 @@ ic880a  | http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html | *
  |  |  |
 --- | --- | ---
 Raspberry PI | http://sk.farnell.com/raspberry-pi/raspberrypi-modb-1gb/raspberry-pi-3-model-b/dp/2525225 | **48 EUR**
-Power supply (~2A 12V) 5,5x2,1 barel | http://sk.farnell.com/powerpax/sw3526/ac-dc-power-supply-12v-1-25a-euro/dp/1971795 | **17 EUR**
+Power supply (~2A 12V) 5,5x2,1 barel | http://sk.farnell.com/powerpax/sw3526-vi/adaptor-ac-dc-12v-1-25a-15w/dp/2678252 | **12 EUR**
 Flash card | http://sk.farnell.com/transcend/tsraspi10-16g/16gb-microsd-card-preloaded-with/dp/2521753 | **14.7 EUR**
 
 #### Lancentrum
