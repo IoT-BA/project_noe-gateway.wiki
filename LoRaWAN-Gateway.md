@@ -22,7 +22,7 @@ All prices including VAT
 
  |  |  |
 --- | --- | ---
-ic880a  | http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html | **215 EUR** (+ 35 EUR shipping to SVK)
+ic880a  | http://webshop.imst.de/ic880a-spi-lorawan-concentrator-868mhz.html | **186 EUR** (+ 35 EUR shipping to SVK)
 
 #### Farnell
 
