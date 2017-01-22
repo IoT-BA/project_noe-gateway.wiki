@@ -1,12 +1,11 @@
 ## Necessary tools
-Only one official version is supported - outdoor type in rugged outdoor enclosure.
+Only one IoT-BA official version is supported - outdoor type in rugged outdoor enclosure.
 
   * screws for wood / plastic 2.5x12mm (8x)
   * screws for wood / plastic  4x6mm (4x)
   * backplate to attach electronics: {{::lorawan_rpi_backplate_alubox.stl|}}
   * clip to hold the DC/DC in place
   * heatshrink to covet the DC/DC adapter
-
 
   * soldering iron
   * solder
