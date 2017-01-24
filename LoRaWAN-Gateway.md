@@ -30,7 +30,6 @@ Flash card | http://sk.farnell.com/transcend/tsraspi10-16g/16gb-microsd-card-pre
  |  |  |
 --- | --- | ---
 Enclosure | http://www.lancentrum.eu/det/sk/11/292/518/StationBox®-ALU | **37 EUR** 
-Passive POE Set - RF Elements|http://www.lancentrum.eu/det/sk/42/186/1338/Passive-PoE™-set-v2-injektor--splitter| **4.5 Eur**
 
 #### Agem
  |  |  |
