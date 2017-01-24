@@ -4,15 +4,10 @@ Only one IoT-BA official version is supported - outdoor type in rugged outdoor e
   * screws for wood / plastic 2.5x12mm (8x)
   * screws for wood / plastic  4x6mm (4x)
   * backplate to attach electronics: {{::lorawan_rpi_backplate_alubox.stl|}}
-  * clip to hold the DC/DC in place
-  * heatshrink to covet the DC/DC adapter
 
-  * soldering iron
-  * solder
-  * blade cutter
   * ethernet cable crimping tool
   * philips / cross-point screwdriver
-  * hex tool to close / open the AluBox
+  * hex tool to close / open the AluBox (included with AluBox)
 
 ## Shopping basket 
 All prices including VAT
@@ -49,12 +44,10 @@ RF Elements waterproof connector | http://www.rfelements.com/assets/Uploads/Data
 --- | --- | ---
 Antenna with N-M connector from 2J - sos.sk - 228150 / 212104-C315N-868MHz | https://www.sos.sk/products/2j/212104-c315n-868mhz-228150 | **11 EUR**
 
-#### RLX
+#### Tindie
  |  |  |
 --- | --- | ---
-Jumper cables | http://rlx.sk/en/prototyping-breadboard-cable-pcb/4419-0mm-to-254mm-dual-female-jumper-wire-200mm-40x-pack-er-pcw00101d.html?search_query=jumper+female&results=46 |**3.59 EUR**
-DC-DC to 5V | http://rlx.sk/en/power-supply-control-boards/2119-lm2596-dc-dc-buck-converter-step-down-power-module-output-125v-35v.html |**4 EUR**
-
+ic880a adapter board | https://www.tindie.com/products/marcel/ic880a-lorawan-poe-adapter-for-raspberry-pi/ |**28 EUR**
 
 ## Putting All Together
 If you need help, follow the instructions on https://github.com/ttn-zh/ic880a-gateway/wiki#putting-it-all-together
