@@ -29,9 +29,13 @@ Flash card | http://sk.farnell.com/transcend/tsraspi10-16g/16gb-microsd-card-pre
 #### Lancentrum
  |  |  |
 --- | --- | ---
-Pigtail|http://www.lancentrum.eu/det/sk/30/41/198/Pigtail-UFLN-F-30cm-RG316| **4.2 EUR**
 Enclosure | http://www.lancentrum.eu/det/sk/11/292/518/StationBox®-ALU | **37 EUR** 
 Passive POE Set - RF Elements|http://www.lancentrum.eu/det/sk/42/186/1338/Passive-PoE™-set-v2-injektor--splitter| **4.5 Eur**
+
+#### Agem
+ |  |  |
+--- | --- | ---
+PoE injector | https://www.agem.sk/sietove-produkty/bezdrotove-siete/napajanie-adaptery/passive-poe-injector-14061174 | **1.6 Eur**|
 
 #### tes-slovakia.sk
 
