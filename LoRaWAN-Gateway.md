@@ -29,7 +29,8 @@ Flash card | http://sk.farnell.com/transcend/tsraspi10-16g/16gb-microsd-card-pre
 
  |  |  |
 --- | --- | ---
-Enclosure | http://www.lancentrum.eu/det/sk/11/292/518/StationBox®-ALU | **37 EUR** 
+Enclosure | http://www.lancentrum.eu/det/sk/11/292/518/StationBox®-ALU | **37 EUR**
+POE | http://www.lancentrum.eu/det/sk/42/37/43/POE2424W | **13 EUR**
 
 ### tes-slovakia.sk
 
@@ -48,12 +49,6 @@ Antenna with N-M connector from 2J - sos.sk - 228150 / 212104-C315N-868MHz | htt
  |  |  |
 --- | --- | ---
 ic880a adapter board | https://www.tindie.com/products/marcel/ic880a-lorawan-poe-adapter-for-raspberry-pi/ |**28 EUR**
-
-### Power supply
-
- |  |  |
---- | --- | ---
- UBIQUITI POE-42 | https://www.i4wifi.cz/PoE/Pasivni/PoE-napajeni-24-V-1-A.html?cur=1 | **12 EUR**
 
 ## Putting All Together
 If you need help, follow the instructions on https://github.com/ttn-zh/ic880a-gateway/wiki#putting-it-all-together
