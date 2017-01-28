@@ -1,4 +1,4 @@
-# LoRaWAN Gateways API Documentation
+
 LoRaWAN Gateways list are available on [gateway list](http://lorawan.sk:8000/api/gws )
 
 ## API Structure
