@@ -37,7 +37,7 @@ POE | http://www.lancentrum.eu/det/sk/42/37/43/POE2424W | **13 EUR**
 
  |  |  |
 --- | --- | ---
-RF Elements waterproof connector | http://www.rfelements.com/assets/Uploads/Datasheet-RJ45-WPC-g.pdf / tyuch@tes-slovakia.sk | **6.5 Eur**
+RF Elements waterproof connector | http://www.rfelements.com/assets/Uploads/Datasheet-RJ45-WPC-g.pdf / contact the following: tyuch@tes-slovakia.sk | **6.5 Eur**
 
 ### SOS
 
