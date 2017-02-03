@@ -29,6 +29,7 @@ Flash card | http://sk.farnell.com/transcend/tsraspi10-16g/16gb-microsd-card-pre
 
  |  |  |
 --- | --- | ---
+Pigtail | http://www.lancentrum.eu/det/sk/30/41/198/Pigtail-UFLN-F-30cm-RG316 | 3,6 EUR
 Enclosure | http://www.lancentrum.eu/det/sk/11/292/518/StationBox®-ALU | **37 EUR**
 POE | http://www.lancentrum.eu/det/sk/42/37/43/POE2424W | **13 EUR**
 
